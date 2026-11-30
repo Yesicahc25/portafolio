@@ -159,7 +159,6 @@ nav a.activo {
     border-color: #ff7eb3;
 }
 
-/* Cuadro de color con el emoji del proyecto */
 .vista {
     height: 160px;
     border-radius: 10px;
@@ -276,7 +275,7 @@ body.claro .imagen-yh {
     box-shadow: 0 0 30px #ffb3d1;
 }
 
-/* ========== CELULAR ========== */
+/* CELULAR */
 @media (max-width: 700px) {
     header {
         flex-wrap: wrap;
