@@ -1,0 +1,354 @@
+/* ===== VARIABLES DE COLOR ===== */
+:root {
+    --color-principal: #0071e3;
+    --color-hover: #0058b0;
+    --color-fondo: #f5f5f7;
+    --color-texto: #1d1d1f;
+    --color-texto-suave: #6e6e73;
+    --color-borde: #d2d2d7;
+    --color-blanco: #ffffff;
+    --color-header: #161617;
+    --color-banda: #1d1d1f;
+    --hero-1: #d6e6ff;
+    --c1: #dbeafe;  
+    --c2: #ede9fe;   
+    --c3: #ccfbf1;   
+    --c4: #fee2e2;   
+    --c5: #ffedd5;   
+    --c6: #dcfce7;   
+}
+
+.oscuro {
+    --color-principal: #2997ff;
+    --color-hover: #5ab0ff;
+    --color-fondo: #000000;
+    --color-texto: #f5f5f7;
+    --color-texto-suave: #a1a1a6;
+    --color-borde: #424245;
+    --color-blanco: #1d1d1f;
+    --color-header: #1d1d1f;
+    --color-banda: #111113;
+    --hero-1: #0b1d3a;
+    --c1: #10294d;
+    --c2: #2a1f4d;
+    --c3: #0d3b36;
+    --c4: #4a1d1d;
+    --c5: #4a2e10;
+    --c6: #123a22;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin: 0;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+header {
+    padding: 14px 30px;
+    background-color: var(--color-header);
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 30px;
+    color: #f5f5f7;
+}
+
+nav {
+    float: right;
+}
+
+nav a {
+    margin-left: 24px;
+    line-height: 30px;
+    text-decoration: none;
+    color: #a1a1a6;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #ffffff;
+}
+
+/* ===== BOTONES ===== */
+.boton,
+button {
+    display: inline-block;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 980px;
+    background-color: var(--color-principal);
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton:hover,
+button:hover {
+    background-color: var(--color-hover);
+}
+
+.boton-claro {
+    background-color: transparent;
+    border: 1px solid var(--color-principal);
+    color: var(--color-principal);
+}
+
+.boton-claro:hover {
+    background-color: var(--color-principal);
+    color: #ffffff;
+}
+
+/* ===== CONTENEDOR Y FILAS ===== */
+.contenedor {
+    margin: 0 30px 35px 30px;
+}
+
+.contenedor h2 {
+    font-size: 26px;
+    margin: 0 0 15px 0;
+}
+
+.fila {
+    overflow: hidden; 
+}
+
+/* ===== TARJETAS DE PRODUCTO ===== */
+.articulo {
+    float: left;
+    width: 23.5%;
+    height: 345px;
+    margin-right: 2%;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: var(--color-blanco);
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.imagen {
+    height: 170px;
+    border-radius: 12px;
+    background-color: #ffffff; 
+    text-align: center;
+    overflow: hidden;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.imagen .emoji {
+    font-size: 70px;
+    line-height: 170px;
+}
+
+.articulo h3 {
+    font-size: 17px;
+    margin: 12px 0 4px 0;
+}
+
+.articulo p {
+    font-size: 13px;
+    line-height: 18px;
+    color: var(--color-texto-suave);
+    margin: 0 0 8px 0;
+}
+
+.precio {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: var(--color-principal);
+    padding: 5px 12px;
+    border-radius: 980px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    clear: both;
+    padding: 25px 20px;
+    text-align: center;
+    background-color: var(--color-header);
+}
+
+footer p {
+    font-size: 12px;
+    color: #a1a1a6;
+    margin: 0 0 6px 0;
+    line-height: 18px;
+}
+
+/* ===== BOTÓN MODO OSCURO ===== */
+#boton-tema {
+    display: block;
+    margin: 20px auto;
+    padding: 8px 18px;
+    font-size: 12px;
+}
+
+/* ===== TÍTULO DE PÁGINA ===== */
+.titulo-pagina {
+    text-align: center;
+    padding: 45px 20px 35px 20px;
+    margin-bottom: 30px;
+    background-color: var(--hero-1);
+}
+
+.titulo-pagina h1 {
+    font-size: 40px;
+    margin: 0 0 10px 0;
+}
+
+.titulo-pagina p {
+    color: var(--color-texto-suave);
+    font-size: 17px;
+    margin: 0;
+}
+
+/* ===== BANDA OSCURA ===== */
+.banda {
+    padding: 45px 30px;
+    margin-bottom: 0;
+    text-align: center;
+    background-color: var(--color-banda);
+    color: #f5f5f7;
+}
+
+.banda h2 {
+    font-size: 28px;
+    margin: 0 0 15px 0;
+}
+
+.banda p {
+    width: 70%;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 24px;
+    color: #a1a1a6;
+}
+
+/* ===== PORTADA (dos columnas) ===== */
+.destacado {
+    overflow: hidden;
+    margin-bottom: 40px;
+    padding: 50px 30px;
+    background-color: var(--hero-1);
+}
+
+.destacado-texto {
+    float: left;
+    width: 48%;
+    margin-top: 30px;
+}
+
+.etiqueta {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 5px 14px;
+    border-radius: 980px;
+    background-color: var(--color-blanco);
+    color: var(--color-principal);
+    font-size: 13px;
+}
+
+.destacado h1 {
+    font-size: 46px;
+    line-height: 52px;
+    margin: 0 0 15px 0;
+}
+
+.destacado p {
+    font-size: 18px;
+    line-height: 26px;
+    color: var(--color-texto-suave);
+    margin: 0 0 25px 0;
+}
+
+.destacado .boton {
+    margin-right: 8px;
+}
+
+.destacado-imagen {
+    float: right;
+    width: 46%;
+    height: 330px;
+    border-radius: 24px;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+.destacado-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* ===== CATEGORÍAS (3 columnas de colores) ===== */
+.tile {
+    float: left;
+    width: 32%;
+    margin-right: 2%;
+    margin-bottom: 18px;
+    padding: 28px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: var(--color-texto);
+}
+
+.ultima-columna {
+    margin-right: 0;
+}
+
+.tile-emoji {
+    font-size: 44px;
+}
+
+.tile h3 {
+    font-size: 22px;
+    margin: 10px 0 4px 0;
+}
+
+.tile p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--color-texto-suave);
+}
+
+.c1 { background-color: var(--c1); }
+.c2 { background-color: var(--c2); }
+.c3 { background-color: var(--c3); }
+.c4 { background-color: var(--c4); }
+.c5 { background-color: var(--c5); }
+.c6 { background-color: var(--c6); }
+
+/* ===== BANDA (3 columnas) ===== */
+.banda-col {
+    float: left;
+    width: 31%;
+    margin: 20px 1% 0 1%;
+    text-align: center;
+}
+
+.banda-col h3 {
+    font-size: 20px;
+    margin: 0 0 8px 0;
+}
+
+.banda-col p {
+    font-size: 14px;
+}
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mundo Apple</title>
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Mundo Apple 🍎</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html" class="activo">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="titulo-pagina">
+        <h1>Contáctanos</h1>
+        <p>¿Tienes alguna duda sobre un producto? Escríbenos y te responderemos lo antes posible.</p>
+    </section>
+
+    <div class="contenedor">
+
+        <!-- formulario -->
+        <section class="formulario">
+            <h2>Envíanos un mensaje</h2>
+            <form>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre">
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" name="correo" id="correo">
+
+                <label for="producto">Producto de interés</label>
+                <select name="producto" id="producto">
+                    <option>iPhone</option>
+                    <option>Mac</option>
+                    <option>iPad</option>
+                    <option>Apple Watch</option>
+                    <option>AirPods</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="mensaje" rows="5"></textarea>
+
+                <button type="submit" class="boton">Enviar</button>
+            </form>
+        </section>
+
+        <!-- información -->
+        <aside class="info-contacto">
+            <h2>Información de contacto</h2>
+            <p><strong>📍 Dirección</strong><br>Calle 10 # 20-30</p>
+            <p><strong>📞 Teléfono</strong><br>300 000 0000</p>
+            <p><strong>✉️ Correo</strong><br>hola@mundoapple.com</p>
+            <p><strong>🕘 Horario</strong><br>Lunes a viernes, 9:00 a 18:00</p>
+        </aside>
+
+    </div>
+
+        <footer>
+        <p> &copy; 2026 Mundo Apple  |  Términos  |  Privacidad  |  Redes sociales</p>
+    </footer>
+
+    <button id="boton-tema">Modo oscuro</button>
+    <script src="js/app.js"></script>
+</body>
+</html>

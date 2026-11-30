@@ -1,0 +1,300 @@
+/* ===== VARIABLES DE COLOR ===== */
+:root {
+    --color-principal: #0071e3;
+    --color-hover: #0058b0;
+    --color-fondo: #f5f5f7;
+    --color-texto: #1d1d1f;
+    --color-texto-suave: #6e6e73;
+    --color-borde: #d2d2d7;
+    --color-blanco: #ffffff;
+    --color-header: #161617;
+    --color-banda: #1d1d1f;
+    --hero-1: #d6e6ff;
+    --c1: #dbeafe;   
+    --c2: #ede9fe;   
+    --c3: #ccfbf1;   
+    --c4: #fee2e2;   
+    --c5: #ffedd5;   
+    --c6: #dcfce7;   
+}
+
+.oscuro {
+    --color-principal: #2997ff;
+    --color-hover: #5ab0ff;
+    --color-fondo: #000000;
+    --color-texto: #f5f5f7;
+    --color-texto-suave: #a1a1a6;
+    --color-borde: #424245;
+    --color-blanco: #1d1d1f;
+    --color-header: #1d1d1f;
+    --color-banda: #111113;
+    --hero-1: #0b1d3a;
+    --c1: #10294d;
+    --c2: #2a1f4d;
+    --c3: #0d3b36;
+    --c4: #4a1d1d;
+    --c5: #4a2e10;
+    --c6: #123a22;
+}
+
+/* ===== ESTILOS GENERALES ===== */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin: 0;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+header {
+    padding: 14px 30px;
+    background-color: var(--color-header);
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 30px;
+    color: #f5f5f7;
+}
+
+nav {
+    float: right;
+}
+
+nav a {
+    margin-left: 24px;
+    line-height: 30px;
+    text-decoration: none;
+    color: #a1a1a6;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #ffffff;
+}
+
+/* ===== BOTONES ===== */
+.boton,
+button {
+    display: inline-block;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 980px;
+    background-color: var(--color-principal);
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.boton:hover,
+button:hover {
+    background-color: var(--color-hover);
+}
+
+.boton-claro {
+    background-color: transparent;
+    border: 1px solid var(--color-principal);
+    color: var(--color-principal);
+}
+
+.boton-claro:hover {
+    background-color: var(--color-principal);
+    color: #ffffff;
+}
+
+/* ===== CONTENEDOR Y FILAS (con float) ===== */
+.contenedor {
+    margin: 0 30px 35px 30px;
+}
+
+.contenedor h2 {
+    font-size: 26px;
+    margin: 0 0 15px 0;
+}
+
+/* ===== TARJETAS DE PRODUCTO ===== */
+.articulo {
+    float: left;
+    width: 23.5%;
+    height: 345px;
+    margin-right: 2%;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: var(--color-blanco);
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.imagen {
+    height: 170px;
+    border-radius: 12px;
+    background-color: #ffffff;  
+    text-align: center;
+    overflow: hidden;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.imagen .emoji {
+    font-size: 70px;
+    line-height: 170px;
+}
+
+.articulo h3 {
+    font-size: 17px;
+    margin: 12px 0 4px 0;
+}
+
+.articulo p {
+    font-size: 13px;
+    line-height: 18px;
+    color: var(--color-texto-suave);
+    margin: 0 0 8px 0;
+}
+
+.precio {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: var(--color-principal);
+    padding: 5px 12px;
+    border-radius: 980px;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    clear: both;
+    padding: 25px 20px;
+    text-align: center;
+    background-color: var(--color-header);
+}
+
+footer p {
+    font-size: 12px;
+    color: #a1a1a6;
+    margin: 0 0 6px 0;
+    line-height: 18px;
+}
+
+/* ===== BOTÓN MODO OSCURO ===== */
+#boton-tema {
+    display: block;
+    margin: 20px auto;
+    padding: 8px 18px;
+    font-size: 12px;
+}
+
+/* ===== TÍTULO DE PÁGINA ===== */
+.titulo-pagina {
+    text-align: center;
+    padding: 45px 20px 35px 20px;
+    margin-bottom: 30px;
+    background-color: var(--hero-1);
+}
+
+.titulo-pagina h1 {
+    font-size: 40px;
+    margin: 0 0 10px 0;
+}
+
+.titulo-pagina p {
+    color: var(--color-texto-suave);
+    font-size: 17px;
+    margin: 0;
+}
+
+/* ===== BANDA OSCURA ===== */
+.banda {
+    padding: 45px 30px;
+    margin-bottom: 0;
+    text-align: center;
+    background-color: var(--color-banda);
+    color: #f5f5f7;
+}
+
+.banda h2 {
+    font-size: 28px;
+    margin: 0 0 15px 0;
+}
+
+.banda p {
+    width: 70%;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 24px;
+    color: #a1a1a6;
+}
+
+/* ===== DOS COLUMNAS ===== */
+.contenedor {
+    overflow: hidden;
+}
+
+.formulario {
+    float: left;
+    width: 60%;
+    padding: 30px;
+    background-color: var(--color-blanco);
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.info-contacto {
+    float: right;
+    width: 37%;
+    padding: 30px;
+    background-color: var(--color-principal);
+    color: #ffffff;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.formulario h2,
+.info-contacto h2 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+}
+
+.info-contacto p {
+    font-size: 15px;
+    line-height: 22px;
+    margin: 18px 0 0 0;
+}
+
+/* ===== FORMULARIO ===== */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: var(--color-texto-suave);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+.formulario button {
+    margin-top: 20px;
+}
+

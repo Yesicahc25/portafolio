@@ -1,0 +1,92 @@
+    /* ESTILOS GENERALES */
+    body{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        background-color: pink;
+    }
+
+    .titulo-superior{
+        margin-bottom: 14px;
+        text-align: center;
+        font-size: 22px;
+        color: #000000;
+    }
+
+    /* ENCABEZADO: LOGO Y MENÚ */
+    header {
+    display: flex;                        
+    width: 75%;
+    margin: 0 auto;                       
+    padding: 14px 24px;
+    background-color: antiquewhite;
+    border-radius: 12px;
+    }
+
+    .logo {
+    font-size: 40px;
+    line-height: 40px;
+    }
+
+    nav {
+    display: flex;
+    margin-left: auto;
+    }
+    nav a {
+    margin-left: 28px;            
+    line-height: 34px;                    
+    font-size: 15px;
+    color: #111111;
+    text-decoration: none;
+    }
+
+    /* TITULO PRINCIPAL */
+    .titulo-principal{
+        width: 60%;
+        margin: 60px auto 0;
+        text-align: center;
+    }
+    .titulo-principal h1{
+        font-size: 50px;
+        line-height: 1.1;
+        color: #ffffff;
+    }
+    .titulo-principal p{
+        margin: 16px 0 28px;
+        font-size: 20px;
+        color: #444444;
+    }
+    .titulo-principal button{
+        padding: 14px 44px;
+        border: 10px;
+        border-radius: 30px;
+        background-color: rgb(255, 77, 107);
+        font-size: 16px;
+        text-align: center;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .titulo-principal button:hover{
+        background-color: rgb(223, 21, 95);
+    }
+
+    /* CARTAS */
+    .cartas{
+        display: flex;
+        width: 75%;
+        margin: 70px auto 0;
+    }
+    .carta{
+        width: 31%;
+        margin: 0 1%;
+        padding: 18px 20px;
+        background-color:antiquewhite;
+        border-radius: 16px;
+        box-shadow: #000000;
+    }
+    .carta h3{
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+    .carta p{
+        font-size: 20px;
+        color: #222222;
+    }

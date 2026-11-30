@@ -1,0 +1,216 @@
+/* GENERALES */
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #FFF8FB;
+    color: #e63da8;
+}
+
+/* BARRA SUPERIOS */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #c2027b;
+    padding: 14px 24px;
+}
+
+.logo{
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar ul{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a{
+    color: #f3dce8;
+    text-decoration: none;
+}
+
+.botonnav{
+    background-color: #e0568a;
+    color: #ffffff;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* CONTENIDO PPAL */
+.contenido-texto{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background-color: #FFE4EE;
+    padding: 50px 24px;
+}
+
+.etiqueta{
+    background-color: #FFFFFF;
+    color: #E0568A;
+    font-size: 13px;
+    padding: 5px 14px;
+    border-radius: 30px;
+}
+
+.contenido-texto h1 {
+    font-size: 44px;
+}
+
+.contenido-texto p {
+    color: #8A6B7C;
+    font-size: 17px;
+}
+
+.leer {
+    background-color: #E0568A;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contenido-texto img{
+    width: 100%;
+    height: 280px;
+    border-radius: 20px;
+}
+
+/* CATEGORIAS */
+.categorias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    padding: 30px 24px;
+}
+
+.chip {
+    background-color: #FFFFFF;
+    color: #4A1F3A;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 20px;
+    border: 2px solid #FFE4EE;
+    border-radius: 30px;
+}
+
+/* ARTICULOS */
+principal {
+    padding-top: 20px;
+}
+
+.principal h2 {
+    font-size: 30px;
+    padding: 0 24px;
+}
+
+.articulos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0 24px 50px;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+
+.tarjeta-emg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 130px;
+    font-size: 50px;
+    background-color: #FFD1E3;
+}
+
+.titulo {
+    align-self: flex-start; 
+    margin: 16px 0 0 16px;
+    background-color: #FFE4EE;
+    color: #E0568A;
+    font-size: 12px;
+    padding: 3px 12px;
+    border-radius: 30px;
+}
+
+.tarjeta h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    padding: 0 16px;
+}
+
+.tarjeta p {
+    color: #8A6B7C;
+    font-size: 14px;
+    margin: 0 0 12px;
+    padding: 0 16px;
+}
+
+.tarjeta .pequeño {
+    margin-top: auto;
+    padding-bottom: 16px;
+    font-size: 12px;
+}
+
+/* PIE DE PAGINA */
+.pie {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+    background-color: #c2027b;
+    color: #F3DCE8;
+    padding: 30px 24px;
+}
+
+.pie-logo {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.pie h4 {
+    margin: 0 0 10px;
+}
+
+.pie p {
+    margin: 0 0 6px;
+}
+
+
+@media (max-width: 800px) {
+    .articulos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .articulos {
+        grid-template-columns: 1fr;
+    }
+    .pie {
+        grid-template-columns: 1fr;
+    }
+}

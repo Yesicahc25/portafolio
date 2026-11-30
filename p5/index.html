@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- EJERCICIO 1 - ENCABEZADO -->
+    <section>
+        <nav class="flex items-center justify-between px-6 py-4 bg-white shadow-sm">
+            <span class="font-bold text-xl text-gray-800">Mi sitio</span>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-600 hover:text-gray-900">Inicio</a>
+                <a href="#" class="text-gray-600 hover:text-gray-900">Acerca de</a>
+            </div>
+        </nav>
+    </section>
+
+    <!-- EJERCICIO 2 - PERFIL -->
+    <section>
+        <div class="bg-gray-200 rounded-2xl shadow-lg p-8 max-w-sm  mx-auto mt-4">
+            <div class="w-24 h-24 rounded-full bg-gray-300 mx-auto mb-4"></div>
+            <h1 class="text-2xl font-bold ">Yesica Hoyos</h1>
+            <p class="text-gray-500 mt-1">Estudiante ADSO</p>
+            <button class="mt-6 inline-block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">Ver perfil</button>
+        </div>
+    </section>
+
+    <!-- EJERCICIO 3 - LISTA DE TAREAS -->
+    <section>
+        <ul class="space-y-3 max-w-md mt-6 font-bold">
+            <li class="bg-white border border-gray-200 rounded-lg p-4 line-through text-gray-400">Leer guia</li>
+            <li class="bg-white border border-gray-200 rounded-lg p-4">Copiar ejemplos</li>
+            <li class="bg-white border border-gray-200 rounded-lg p-4">Realizar ejercicios</li>
+        </ul>
+    </section>
+
+    <!-- EJERCICIO 4 - GALERIA RESPONSIVE -->
+    <section>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+        <div class="bg-pink-500 text-white p-10 rounded-lg text-center font-bold">Tarjeta 1</div>
+        <div class="bg-purple-500 text-white p-10 rounded-lg text-center font-bold">Tarjeta 2</div>
+        <div class="bg-blue-500 text-white p-10 rounded-lg text-center font-bold">Tarjeta 3</div>
+        <div class="bg-rose-500 text-white p-10 rounded-lg text-center font-bold">Tarjeta 4</div>
+        <div class="bg-yellow-500 text-white p-10 rounded-lg text-center font-bold">Tarjeta 5</div>
+        <div class="bg-teal-500 text-white p-10 rounded-lg text-center font-bold">Tarjeta 6</div>
+    </div>
+    </section>
+
+    <!-- EJERCICIO 5 - FORMULARIO DE REGISTRO -->
+    <section>
+    <form class="max-w-md mx-auto bg-white p-6 rounded-2xl shadow-md space-y-4 mt-6">
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Nombre</label>
+            <input type="text" placeholder="Tu nombre" 
+            class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Correo</label>
+            <input type="email" placeholder="tucorreo@ejemplo.com" 
+            class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-2 focus:outline-blue-600">
+        </div>
+        <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Contraseña</label>
+            <input type="password" class="w-full border border-gray-300 rounded-lg px-3 py-2">
+        </div>
+        <button class="w-full bg-lime-500 hover:bg-lime-700 text-white py-2 rounded-lg">Iniciar Sesión</button>
+    </form>
+    </section> 
+
+    <!-- EJERCICIO 6 - PRECIOS -->
+    <section>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center mt-6">
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+                <h3 class="font-bold text-lg">Básico</h3>
+                <p class="text-3xl font-bold mt-2">$0</p>
+                <p class="text-gray-500 mt-2">Conocenos, registrate y empieza tu experiencia</p>
+                <button class="mt-6 w-full bg-pink-700 hover:bg-pink-900 text-white py-2 rounded-lg">Iniciar plan Básico</button>
+        </div>
+        <div class="bg-white rounded-2xl border-2 border-blue-600 shadow-xl p-6">
+                <h3 class="font-bold text-lg text-blue-600">Pro</h3>
+                <p class="text-3xl font-bold mt-2">$49.000</p>
+                <p class="text-gray-500 mt-2">Accede a mayores beneficios y funcionalidades.</p>
+                <button class="mt-6 w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg">Obtener plan Pro</button>
+        </div>
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+                <h3 class="font-bold text-lg">Empresas</h3>
+                <p class="text-3xl font-bold mt-2">$149.000</p>
+                <p class="text-gray-500 mt-2">Sin límites para tu equipo.</p>
+                <button class="mt-6 w-full bg-pink-700 hover:bg-pink-900 text-white py-2 rounded-lg">Obtener plan Empresas</button>
+        </div>
+        </div>
+    </section>
+
+</body>
+</html>
